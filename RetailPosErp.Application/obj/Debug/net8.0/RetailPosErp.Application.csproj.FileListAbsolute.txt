@@ -1,0 +1,17 @@
+E:\Dot Net Project\RetailPosErp.Application\bin\Debug\net8.0\RetailPosErp.Application.deps.json
+E:\Dot Net Project\RetailPosErp.Application\bin\Debug\net8.0\RetailPosErp.Application.dll
+E:\Dot Net Project\RetailPosErp.Application\bin\Debug\net8.0\RetailPosErp.Application.pdb
+E:\Dot Net Project\RetailPosErp.Application\bin\Debug\net8.0\RetailPosErp.Domain.dll
+E:\Dot Net Project\RetailPosErp.Application\bin\Debug\net8.0\RetailPosErp.Infrastructure.dll
+E:\Dot Net Project\RetailPosErp.Application\bin\Debug\net8.0\RetailPosErp.Domain.pdb
+E:\Dot Net Project\RetailPosErp.Application\bin\Debug\net8.0\RetailPosErp.Infrastructure.pdb
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPosErp.Application.csproj.AssemblyReference.cache
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPosErp.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPosErp.Application.AssemblyInfoInputs.cache
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPosErp.Application.AssemblyInfo.cs
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPosErp.Application.csproj.CoreCompileInputs.cache
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPo.D985FF64.Up2Date
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPosErp.Application.dll
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\refint\RetailPosErp.Application.dll
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\RetailPosErp.Application.pdb
+E:\Dot Net Project\RetailPosErp.Application\obj\Debug\net8.0\ref\RetailPosErp.Application.dll

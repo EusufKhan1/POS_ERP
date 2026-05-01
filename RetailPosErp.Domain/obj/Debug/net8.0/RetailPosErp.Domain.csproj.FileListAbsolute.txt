@@ -1,0 +1,11 @@
+E:\Dot Net Project\RetailPosErp.Domain\bin\Debug\net8.0\RetailPosErp.Domain.deps.json
+E:\Dot Net Project\RetailPosErp.Domain\bin\Debug\net8.0\RetailPosErp.Domain.dll
+E:\Dot Net Project\RetailPosErp.Domain\bin\Debug\net8.0\RetailPosErp.Domain.pdb
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\RetailPosErp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\RetailPosErp.Domain.AssemblyInfoInputs.cache
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\RetailPosErp.Domain.AssemblyInfo.cs
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\RetailPosErp.Domain.csproj.CoreCompileInputs.cache
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\RetailPosErp.Domain.dll
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\refint\RetailPosErp.Domain.dll
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\RetailPosErp.Domain.pdb
+E:\Dot Net Project\RetailPosErp.Domain\obj\Debug\net8.0\ref\RetailPosErp.Domain.dll
